@@ -27,21 +27,24 @@ paths:
           schema:
             type: string
           required: true
-          description: Time in HH:MM format (24-hour)
+          description: Time in HH:MM or HH:MM:SS format (24-hour)
           example: '14:30'
         - name: fromTimezone
           in: query
           schema:
             type: string
           required: true
-          description: Source IANA timezone identifier
+          description: >-
+            Source timezone: an IANA name (America/New_York), a North American
+            abbreviation (EST, EDT, PST, PDT and so on, always DST-aware) or a
+            UTC/GMT offset such as UTC+05:30
           example: America/New_York
         - name: toTimezone
           in: query
           schema:
             type: string
           required: true
-          description: Target IANA timezone identifier
+          description: Target timezone, in the same forms as fromTimezone
           example: Europe/London
         - name: date
           in: query
