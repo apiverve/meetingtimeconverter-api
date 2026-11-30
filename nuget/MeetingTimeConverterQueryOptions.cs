@@ -11,19 +11,19 @@ namespace APIVerve.API.MeetingTimeConverter
     public class MeetingTimeConverterQueryOptions
     {
         /// <summary>
-        /// Time in HH:MM format (24-hour)
+        /// Time in HH:MM or HH:MM:SS format (24-hour)
         /// </summary>
         [JsonProperty("time")]
         public string Time { get; set; }
 
         /// <summary>
-        /// Source IANA timezone identifier
+        /// Source timezone: an IANA name (America/New_York), a North American abbreviation (EST, EDT, PST, PDT and so on, always DST-aware) or a UTC/GMT offset such as UTC+05:30
         /// </summary>
         [JsonProperty("fromTimezone")]
         public string FromTimezone { get; set; }
 
         /// <summary>
-        /// Target IANA timezone identifier
+        /// Target timezone, in the same forms as fromTimezone
         /// </summary>
         [JsonProperty("toTimezone")]
         public string ToTimezone { get; set; }
