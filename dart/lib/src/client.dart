@@ -49,9 +49,9 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/meetingtimeconverter?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [time] (required) - Time in HH:MM format (24-hour) [format: time]
-/// * [fromTimezone] (required) - Source IANA timezone identifier [format: timezone]
-/// * [toTimezone] (required) - Target IANA timezone identifier [format: timezone]
+/// * [time] (required) - Time in HH:MM or HH:MM:SS format (24-hour) [format: time]
+/// * [fromTimezone] (required) - Source timezone: an IANA name (America/New_York), a North American abbreviation (EST, EDT, PST, PDT and so on, always DST-aware) or a UTC/GMT offset such as UTC+05:30 [format: timezone]
+/// * [toTimezone] (required) - Target timezone, in the same forms as fromTimezone [format: timezone]
 /// * [date] - Optional date in YYYY-MM-DD format (defaults to today) [format: date]
 class MeetingtimeconverterClient {
   final String apiKey;
