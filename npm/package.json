@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/meetingtimeconverter",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Meeting Time Converter transforms meeting times between any two timezones, calculating time differences and UTC offsets for global coordination.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
