@@ -33,6 +33,8 @@ declare module '@apiverve/meetingtimeconverter' {
       timeDifference: number | null;
       fromOffset:     null | string;
       toOffset:       null | string;
+      convertedDate:  Date | null;
+      dayOffset:      number | null;
   }
 
   export default class meetingtimeconverterWrapper {
