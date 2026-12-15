@@ -35,9 +35,10 @@ paths:
             type: string
           required: true
           description: >-
-            Source timezone: an IANA name (America/New_York), a North American
-            abbreviation (EST, EDT, PST, PDT and so on, always DST-aware) or a
-            UTC/GMT offset such as UTC+05:30
+            Source timezone: an IANA name (America/New_York), a common
+            abbreviation (EST, PDT, BST, CET, CEST, IST, JST, KST, SGT, HKT,
+            AEST, AEDT, NZST and others, always DST-aware) or a UTC/GMT offset
+            such as UTC+05:30
           example: America/New_York
         - name: toTimezone
           in: query
@@ -82,6 +83,8 @@ paths:
                   timeDifference: 5
                   fromOffset: '-04:00'
                   toOffset: '+01:00'
+                  convertedDate: '2026-09-18'
+                  dayOffset: 0
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':

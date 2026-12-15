@@ -221,7 +221,9 @@ A real response from the Meeting Time Converter API:
     "toTimezone": "Europe/London",
     "timeDifference": 5,
     "fromOffset": "-04:00",
-    "toOffset": "+01:00"
+    "toOffset": "+01:00",
+    "convertedDate": "2026-09-18",
+    "dayOffset": 0
   }
 }
 ```
