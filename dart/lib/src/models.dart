@@ -64,6 +64,8 @@ class MeetingtimeconverterData {
   num? timeDifference;
   String? fromOffset;
   String? toOffset;
+  String? convertedDate;
+  num? dayOffset;
 
   MeetingtimeconverterData({
     this.originalTime,
@@ -74,6 +76,8 @@ class MeetingtimeconverterData {
     this.timeDifference,
     this.fromOffset,
     this.toOffset,
+    this.convertedDate,
+    this.dayOffset,
   });
 
   factory MeetingtimeconverterData.fromJson(Map<String, dynamic> json) => MeetingtimeconverterData(
@@ -85,6 +89,8 @@ class MeetingtimeconverterData {
       timeDifference: json['timeDifference'],
       fromOffset: json['fromOffset'],
       toOffset: json['toOffset'],
+      convertedDate: json['convertedDate'],
+      dayOffset: json['dayOffset'],
     );
 }
 

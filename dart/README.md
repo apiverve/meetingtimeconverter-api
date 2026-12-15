@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_meetingtimeconverter: ^1.2.7
+  apiverve_meetingtimeconverter: ^1.2.8
 ```
 
 Then run:
@@ -62,7 +62,9 @@ void main() async {
     "toTimezone": "Europe/London",
     "timeDifference": 5,
     "fromOffset": "-04:00",
-    "toOffset": "+01:00"
+    "toOffset": "+01:00",
+    "convertedDate": "2026-09-18",
+    "dayOffset": 0
   }
 }
 ```

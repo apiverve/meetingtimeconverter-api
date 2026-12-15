@@ -50,8 +50,8 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [time] (required) - Time in HH:MM or HH:MM:SS format (24-hour) [format: time]
-/// * [fromTimezone] (required) - Source timezone: an IANA name (America/New_York), a North American abbreviation (EST, EDT, PST, PDT and so on, always DST-aware) or a UTC/GMT offset such as UTC+05:30 [format: timezone]
-/// * [toTimezone] (required) - Target timezone, in the same forms as fromTimezone [format: timezone]
+/// * [fromTimezone] (required) - Source timezone: an IANA name (America/New_York), a common abbreviation (EST, PDT, BST, CET, CEST, IST, JST, KST, SGT, HKT, AEST, AEDT, NZST and others, always DST-aware) or a UTC/GMT offset such as UTC+05:30
+/// * [toTimezone] (required) - Target timezone, in the same forms as fromTimezone
 /// * [date] - Optional date in YYYY-MM-DD format (defaults to today) [format: date]
 class MeetingtimeconverterClient {
   final String apiKey;
@@ -61,8 +61,8 @@ class MeetingtimeconverterClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'time': ValidationRule(type: 'string', required: true, format: 'time'),
-    'fromTimezone': ValidationRule(type: 'string', required: true, format: 'timezone'),
-    'toTimezone': ValidationRule(type: 'string', required: true, format: 'timezone'),
+    'fromTimezone': ValidationRule(type: 'string', required: true),
+    'toTimezone': ValidationRule(type: 'string', required: true),
     'date': ValidationRule(type: 'string', required: false, format: 'date'),
   };
 
