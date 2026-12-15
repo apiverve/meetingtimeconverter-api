@@ -55,6 +55,12 @@ namespace APIVerve.API.MeetingTimeConverter
 
         [JsonProperty("toOffset")]
         public string ToOffset { get; set; }
+
+        [JsonProperty("convertedDate")]
+        public DateTimeOffset? ConvertedDate { get; set; }
+
+        [JsonProperty("dayOffset")]
+        public long? DayOffset { get; set; }
     }
 
     public partial class Premium

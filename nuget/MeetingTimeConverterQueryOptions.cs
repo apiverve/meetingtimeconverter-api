@@ -17,7 +17,7 @@ namespace APIVerve.API.MeetingTimeConverter
         public string Time { get; set; }
 
         /// <summary>
-        /// Source timezone: an IANA name (America/New_York), a North American abbreviation (EST, EDT, PST, PDT and so on, always DST-aware) or a UTC/GMT offset such as UTC+05:30
+        /// Source timezone: an IANA name (America/New_York), a common abbreviation (EST, PDT, BST, CET, CEST, IST, JST, KST, SGT, HKT, AEST, AEDT, NZST and others, always DST-aware) or a UTC/GMT offset such as UTC+05:30
         /// </summary>
         [JsonProperty("fromTimezone")]
         public string FromTimezone { get; set; }

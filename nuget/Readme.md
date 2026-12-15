@@ -400,7 +400,9 @@ using (var apiClient = new MeetingTimeConverterAPIClient("[YOUR_API_KEY]"))
     "toTimezone": "Europe/London",
     "timeDifference": 5,
     "fromOffset": "-04:00",
-    "toOffset": "+01:00"
+    "toOffset": "+01:00",
+    "convertedDate": "2026-09-18",
+    "dayOffset": 0
   }
 }
 ```

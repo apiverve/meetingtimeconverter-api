@@ -68,8 +68,8 @@ namespace APIVerve.API.MeetingTimeConverter
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
             { "time", new ValidationRule { Type = "string", Required = true, Format = "time" } },
-            { "fromTimezone", new ValidationRule { Type = "string", Required = true, Format = "timezone" } },
-            { "toTimezone", new ValidationRule { Type = "string", Required = true, Format = "timezone" } },
+            { "fromTimezone", new ValidationRule { Type = "string", Required = true } },
+            { "toTimezone", new ValidationRule { Type = "string", Required = true } },
             { "date", new ValidationRule { Type = "string", Required = false, Format = "date" } }
         };
 
