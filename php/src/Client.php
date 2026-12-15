@@ -35,8 +35,8 @@ class Client
      */
     private const VALIDATION_RULES = [
         'time' => ['type' => 'string', 'required' => true, 'format' => 'time'],
-        'fromTimezone' => ['type' => 'string', 'required' => true, 'format' => 'timezone'],
-        'toTimezone' => ['type' => 'string', 'required' => true, 'format' => 'timezone'],
+        'fromTimezone' => ['type' => 'string', 'required' => true],
+        'toTimezone' => ['type' => 'string', 'required' => true],
         'date' => ['type' => 'string', 'required' => false, 'format' => 'date']
     ];
 
