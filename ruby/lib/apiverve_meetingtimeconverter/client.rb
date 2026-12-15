@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'time' => { type: 'string', required: true, format: 'time' }, 'fromTimezone' => { type: 'string', required: true, format: 'timezone' }, 'toTimezone' => { type: 'string', required: true, format: 'timezone' }, 'date' => { type: 'string', required: false, format: 'date' } }
+      VALIDATION_RULES = { 'time' => { type: 'string', required: true, format: 'time' }, 'fromTimezone' => { type: 'string', required: true }, 'toTimezone' => { type: 'string', required: true }, 'date' => { type: 'string', required: false, format: 'date' } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
